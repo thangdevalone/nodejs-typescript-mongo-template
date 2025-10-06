@@ -1,4 +1,4 @@
-# 🏠 Boarding House Management System API
+# NODEJS System API
 
 A production-ready, modern Node.js backend built with TypeScript, Express, MongoDB, and JWT authentication. Features include email verification, refresh tokens stored in HTTP-only cookies, comprehensive API documentation, and Docker support.
 
@@ -333,7 +333,7 @@ This project is licensed under the MIT License.
 
 ## 📞 Support
 
-For support, email support@boardinghouse.com or open an issue in the repository.
+For support, email quangthangvltg@gmail.com or open an issue in the repository.
 
 ---
 
